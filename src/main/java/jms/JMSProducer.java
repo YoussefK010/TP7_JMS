@@ -21,7 +21,7 @@ public class JMSProducer {
             Topic topic = session.createTopic("TEST.TOPIC");
             MessageProducer producer = session.createProducer(topic);
             producer.setDeliveryMode(DeliveryMode.NON_PERSISTENT);
-            TextMessage message = session.createTextMessage("Hello World! From: NomPrenom");
+            TextMessage message = session.createTextMessage("Hello World! From: Youssef Karray");
             producer.send(message);
             System.out.println("Message envoyé : " + message.getText());
             session.commit();
